@@ -1,0 +1,6 @@
+@OpenSourceDeliveryService_HostAddress = http://localhost:5290
+
+GET {{OpenSourceDeliveryService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
