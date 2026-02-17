@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OpenSourceDeliveryService")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d9646ee55a0e4b6eac8e3a9b912f2c7df68d0185")]
 [assembly: System.Reflection.AssemblyProductAttribute("OpenSourceDeliveryService")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OpenSourceDeliveryService")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
